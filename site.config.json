@@ -1,0 +1,285 @@
+{
+  "theme": "signal",
+  "visitorSwitch": true,
+  "filmsShown": "all",
+  "github": {
+    "repository": "yasiinetells/yasiinetells.github.io",
+    "branch": "main"
+  },
+  "site": {
+    "name": "yasiinetells",
+    "tagline": "Little cartoons about your brain. Strange true stories from history.",
+    "description": "Short animated films: little cartoons about your brain, and strange true stories from history.",
+    "url": "https://yasiinetells.github.io/"
+  },
+  "motion": {
+    "opening": true,
+    "clips": true
+  },
+  "links": [
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@mindlingstudio",
+      "hidden": false
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@mindlingstudio",
+      "hidden": false
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/mindlingstudio/",
+      "hidden": false
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/mindlingstudio",
+      "hidden": false
+    }
+  ],
+  "films": [
+    {
+      "id": "corpse-trial",
+      "title": "The Corpse Trial",
+      "when": "Rome, 897",
+      "text": "Pope Stephen VI had Formosus taken out of the tomb, dressed, seated on a throne and tried. A deacon answered for him.",
+      "clip": "assets/clips/corpse-trial.mp4",
+      "still": "assets/clips/corpse-trial.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "the-last-slice",
+      "title": "The last slice",
+      "when": "",
+      "text": "Seven slices vanish in two minutes. The eighth gets cut in half until it’s a molecule.",
+      "clip": "assets/clips/the-last-slice.mp4",
+      "still": "assets/clips/the-last-slice.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "weevil-trial",
+      "title": "The Beetles’ Lawyers",
+      "when": "Savoy, 1587",
+      "text": "Winegrowers took a swarm of weevils to court, and the court gave the beetles real lawyers.",
+      "clip": "assets/clips/weevil-trial.mp4",
+      "still": "assets/clips/weevil-trial.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "the-foot",
+      "title": "The foot",
+      "when": "",
+      "text": "2:13 AM. Something clicks in the kitchen. Mino pays rent on that kitchen and is still not going in there.",
+      "clip": "assets/clips/the-foot.mp4",
+      "still": "assets/clips/the-foot.jpg",
+      "link": "",
+      "posted": true,
+      "hidden": false
+    },
+    {
+      "id": "invisible-tray",
+      "title": "The invisible tray",
+      "when": "",
+      "text": "You’re shivering on a friend’s sofa, waving off the blanket before you even think about it.",
+      "clip": "assets/clips/invisible-tray.mp4",
+      "still": "assets/clips/invisible-tray.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "gold-king",
+      "title": "The King Who Broke Gold",
+      "when": "Cairo, 1324",
+      "text": "Mansa Musa stopped in Cairo and gave away so much gold that its price fell. Then he had to borrow money to get home.",
+      "clip": "assets/clips/gold-king.mp4",
+      "still": "assets/clips/gold-king.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "any-questions",
+      "title": "Any questions?",
+      "when": "",
+      "text": "Mino has a question. It’s “what?” But nobody else’s hand is up, so Mino does the nod and writes down the date.",
+      "clip": "assets/clips/any-questions.mp4",
+      "still": "assets/clips/any-questions.jpg",
+      "link": "",
+      "posted": true,
+      "hidden": false
+    },
+    {
+      "id": "dancing-plague",
+      "title": "The Dancing Plague",
+      "when": "Strasbourg, 1518",
+      "text": "A woman stepped into the street and began to dance, with no music at all. Within weeks, hundreds had joined her.",
+      "clip": "assets/clips/dancing-plague.mp4",
+      "still": "assets/clips/dancing-plague.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "i-was-up",
+      "title": "No, no, I was up!",
+      "when": "",
+      "text": "The phone rang at 3:00. Mino answered with a sofa button printed on one cheek.",
+      "clip": "assets/clips/i-was-up.mp4",
+      "still": "assets/clips/i-was-up.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "almost-there",
+      "title": "I’m almost there!",
+      "when": "",
+      "text": "“I’m almost there!” says Mino, in a towel, with shampoo still in.",
+      "clip": "assets/clips/almost-there.mp4",
+      "still": "assets/clips/almost-there.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "the-stove",
+      "title": "The stove",
+      "when": "",
+      "text": "It was off. It was off every time. So why does the last look feel blurrier than the first?",
+      "clip": "assets/clips/the-stove.mp4",
+      "still": "assets/clips/the-stove.jpg",
+      "link": "",
+      "posted": true,
+      "hidden": false
+    },
+    {
+      "id": "ensisheim",
+      "title": "They Chained a Falling Star",
+      "when": "Ensisheim, 1492",
+      "text": "A stone fell out of the sky into a wheat field. People broke off pieces, so the town put it in chains.",
+      "clip": "assets/clips/ensisheim.mp4",
+      "still": "assets/clips/ensisheim.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "i-love-it",
+      "title": "I love it!",
+      "when": "",
+      "text": "Mino does not love it. Six weeks later, Mino gets the exact same haircut.",
+      "clip": "assets/clips/i-love-it.mp4",
+      "still": "assets/clips/i-love-it.jpg",
+      "link": "",
+      "posted": true,
+      "hidden": false
+    },
+    {
+      "id": "overthinking-2am",
+      "title": "One bad line",
+      "when": "",
+      "text": "Now it’s 2:47 AM, and Mino’s brain is editing the entire evening down to two words.",
+      "clip": "assets/clips/overthinking-2am.mp4",
+      "still": "assets/clips/overthinking-2am.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "is-that-me",
+      "title": "Is THAT what I sound like?",
+      "when": "",
+      "text": "Mino would just like to know how long everyone else has been hearing THAT laugh.",
+      "clip": "assets/clips/is-that-me.mp4",
+      "still": "assets/clips/is-that-me.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "herostratus",
+      "title": "The Name They Banned",
+      "when": "Ephesus, 356 BC",
+      "text": "A man burned down a temple so people would remember him. The city voted to forget him.",
+      "clip": "assets/clips/herostratus.mp4",
+      "still": "assets/clips/herostratus.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "haha-yeah",
+      "title": "Haha, yeah!",
+      "when": "",
+      "text": "Mino said “what?” twice. The third time, Mino said “Haha, yeah!” Now there’s a helmet.",
+      "clip": "assets/clips/haha-yeah.mp4",
+      "still": "assets/clips/haha-yeah.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "take-your-time",
+      "title": "Take your time!",
+      "when": "",
+      "text": "The person with the palm tree is now running with a palm tree. And there’s one more behind them.",
+      "clip": "assets/clips/take-your-time.mp4",
+      "still": "assets/clips/take-your-time.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "gold-leaf",
+      "title": "The Gold Leaf Rule",
+      "when": "1340",
+      "text": "Gold leaf was so thin that scribes held their breath to lay it.",
+      "clip": "assets/clips/gold-leaf.mp4",
+      "still": "assets/clips/gold-leaf.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "seems-so-slow",
+      "title": "Why everyone seems so slow",
+      "when": "",
+      "text": "Dad wants bigger text on his phone. “Press the three lines,” says Mino. Dad finds three on his sock.",
+      "clip": "assets/clips/seems-so-slow.mp4",
+      "still": "assets/clips/seems-so-slow.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "i-remember-you",
+      "title": "Of course I remember you!",
+      "when": "",
+      "text": "Someone baked Mino a cake with no raisins. In Mino’s phone, that person is “Tall”.",
+      "clip": "assets/clips/i-remember-you.mp4",
+      "still": "assets/clips/i-remember-you.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    },
+    {
+      "id": "ketchup",
+      "title": "Ketchup, ketchup, ketchup",
+      "when": "",
+      "text": "Mino’s talking to the fridge. Someone in the next room thinks it’s a question.",
+      "clip": "assets/clips/ketchup.mp4",
+      "still": "assets/clips/ketchup.jpg",
+      "link": "",
+      "posted": false,
+      "hidden": false
+    }
+  ]
+}
